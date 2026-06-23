@@ -1,0 +1,11 @@
+START RequestId: 12345
+
+INFO: Extracting data from API
+
+INFO: Retrieved 20 records
+
+INFO: Uploading raw payload to S3
+
+INFO: S3 upload successful
+
+END RequestId: 12345

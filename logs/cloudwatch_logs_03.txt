@@ -1,0 +1,9 @@
+START RequestId: 24680
+
+INFO: Loading records into PostgreSQL
+
+INFO: Inserted 20 rows
+
+INFO: ETL Job Completed Successfully
+
+END RequestId: 24680

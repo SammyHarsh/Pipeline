@@ -1,0 +1,11 @@
+START RequestId: 67890
+
+INFO: Transforming records
+
+INFO: Data validation completed
+
+INFO: Schema enforcement passed
+
+INFO: Generated transformed dataset
+
+END RequestId: 67890
